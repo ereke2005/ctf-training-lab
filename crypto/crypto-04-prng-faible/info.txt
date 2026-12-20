@@ -1,0 +1,3 @@
+Le serveur a chiffré le flag avec une clé XOR dérivée d'un jeton aléatoire.
+Le jeton a été généré juste après le démarrage, à l'heure Unix (serveur) : 1765500000
+Note interne (fuitée) : la génération utilise random.seed(heure_unix) puis 16 caractères hexadécimaux.
